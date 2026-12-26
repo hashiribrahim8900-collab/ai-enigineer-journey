@@ -17,13 +17,16 @@ else :
 '''
 
 
-
+'''
 
 skills = ["git", "api","gaming","dance"]
 
 for i in range (len(skills)):
     print(skills[i])
 
+'''
 
-
-
+def greet (name):
+    return f'hello {name}'
+message = greet('ali')
+print (message)
