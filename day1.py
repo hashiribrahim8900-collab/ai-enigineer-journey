@@ -1,12 +1,17 @@
 name = 'hashir'
-age = 20
+age = 18
+city = 'hafizabad'
 print(name)
 print(age)
+print(city)
 
-if age > 25:
-    print(f'{name} is older then 25')
+
+if age <= 18:
+    print(f'{name} is younger and resident of {city}')
+elif age >= 50:
+    print(f'{name} is a senior citizen of {city}')    
 else :
-    print(f'{name} is younger then 25')    
+    print(f'{name} is mid range man and resident of {city}')
 
 
 
