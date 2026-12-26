@@ -1,4 +1,4 @@
-name = 'hashir'
+'''    name = 'hashir'
 age = 18
 city = 'hafizabad'
 print(name)
@@ -13,6 +13,16 @@ elif age >= 50:
 else :
     print(f'{name} is mid range man and resident of {city}')
 
+
+'''
+
+
+
+
+skills = ["git", "api","gaming","dance"]
+
+for i in range (len(skills)):
+    print(skills[i])
 
 
 
