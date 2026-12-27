@@ -26,7 +26,11 @@ for i in range (len(skills)):
 
 '''
 
+
+'''
 def greet (name):
     return f'hello {name}'
 message = greet('ali')
 print (message)
+'''
+
